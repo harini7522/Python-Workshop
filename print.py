@@ -1,0 +1,6 @@
+print("hello, World!")
+print("Name:Harini")
+print("Dept:Computer Science")
+print("Course:BSc cs[AIML]")
+print("Year:3rd year")
+print("Age:",19)
